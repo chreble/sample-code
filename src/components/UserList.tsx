@@ -7,11 +7,11 @@ const UserList: React.FC = () => {
   const [loading, setLoading] = useState<boolean>(true); 
   const [error, setError] = useState<string | null>(null); 
 
-
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const response = await axios.get('http://localhost:8081/api/getuserpractice'); 
+        // CHANGE: Incorrect API endpoint
+        const response = await axios.get('http://localhost:8081/api/wrongendpoint'); 
         setUsers(response.data); 
         setLoading(false);
       } catch (err) {
@@ -47,7 +47,6 @@ const UserList: React.FC = () => {
         </tbody>
       </table>
 
-    
       <div className="text-center mt-4">
         <Link to="/" className="btn btn-secondary">Back to Home</Link>
       </div>
