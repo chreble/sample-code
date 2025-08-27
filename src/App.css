@@ -1,0 +1,114 @@
+/* Body and Global Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fc;
+  color: #333;
+}
+
+/* Flex container for the main page layout */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Styling for header text */
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Navigation link styling */
+a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Spacer styles for various sections */
+.mt-5 {
+  margin-top: 50px;
+}
+
+.mb-4 {
+  margin-bottom: 40px;
+}
+
+/* For specific pages */
+.user-list-page {
+  padding: 20px;
+}
+
+/* Add extra space for buttons to avoid crowding */
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+/* View User List Button */
+.view-users-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.view-users-btn:hover {
+  background-color: #218838;
+}
+
+/* Add User Button */
+.add-user-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.add-user-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Remove the default link styling in the form */
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+/* General Card Styling */
+.card {
+  width: 100%;
+  max-width: 480px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Center form fields */
+form {
+  width: 100%;
+}
+
+input.form-control {
+  padding: 12px;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  width: 100%;
+  border: 1px solid #ced4da;
+}
