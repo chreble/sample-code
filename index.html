@@ -2,12 +2,52 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="A modern React + TypeScript + Vite application" />
+    <meta name="keywords" content="React, TypeScript, Vite, Frontend" />
+    <meta name="author" content="Your Name" />
+
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#317EFB" />
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="/src/styles/global.css" />
+
+    <title>Todo</title>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Loading Spinner before React mounts -->
+    <div id="root">
+      <div id="loading-spinner" style="display:flex;align-items:center;justify-content:center;height:100vh;">
+        <svg width="50" height="50" viewBox="0 0 50 50">
+          <circle 
+            cx="25" 
+            cy="25" 
+            r="20" 
+            stroke="#317EFB" 
+            stroke-width="5" 
+            fill="none" 
+            stroke-linecap="round"
+            stroke-dasharray="100"
+            stroke-dashoffset="0">
+            <animateTransform 
+              attributeName="transform" 
+              type="rotate" 
+              from="0 25 25" 
+              to="360 25 25" 
+              dur="1s" 
+              repeatCount="indefinite" />
+          </circle>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Main React App -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

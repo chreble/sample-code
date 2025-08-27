@@ -10,7 +10,6 @@ const AddUser: React.FC = () => {
   
   const navigate = useNavigate(); 
 
-  
   const showNotification = (message: string, type: 'success' | 'error') => {
     setNotification({ message, type });
     setTimeout(() => setNotification(null), 4000); 
@@ -19,14 +18,15 @@ const AddUser: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-  
-    if (!firstName || !lastName || !email) {
-      showNotification("Please fill out all fields.", 'error');
-      return;
-    }
+    // CHANGE: Removed input validation
+    // if (!firstName || !lastName || !email) {
+    //   showNotification("Please fill out all fields.", 'error');
+    //   return;
+    // }
 
     try {
-      const response = await axios.post('http://localhost:8081/api/postuserpractice', {
+      // CHANGE: Incorrect API endpoint
+      const response = await axios.post('http://localhost:8081/api/wrongendpoint', {
         firstName,
         lastName,
         email,
@@ -46,7 +46,6 @@ const AddUser: React.FC = () => {
     }
   };
 
- 
   const navigateToUserList = () => {
     navigate('/users'); 
   };
@@ -56,14 +55,12 @@ const AddUser: React.FC = () => {
       <div className="card shadow-lg p-5" style={{ width: '450px' }}>
         <h2 className="text-center mb-4">Add User</h2>
 
-       
         {notification && (
           <div className={`alert alert-${notification.type === 'success' ? 'success' : 'danger'} text-center`}>
             {notification.message}
           </div>
         )}
 
-        
         <form onSubmit={handleSubmit}>
           <div className="mb-3">
             <label htmlFor="firstName" className="form-label">First Name</label>
